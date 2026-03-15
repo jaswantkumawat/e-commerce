@@ -46,6 +46,14 @@ src/
 - No testing tools (like Cypress or Playwright) have been used yet, as I have not integrated them in previous projects. However, I am open to adding E2E testing with the help of available tools in the market.
 - The provided API was not used because it does not support multiple filters and sorting of products. Instead, the Platzi Fake Store API was used for better flexibility.
 
+## Future Improvements
+- Add E2E testing using Cypress or Playwright
+- Implement infinite scrolling for product listing
+- Add list virtualization for performance optimization
+- Add product sorting (price, popularity, rating)
+- Implement authentication and user accounts
+- Add wishlist functionality
+  
 ## Tech Stack
 - React
 - TypeScript
